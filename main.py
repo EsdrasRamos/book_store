@@ -18,7 +18,7 @@ def main():
 
      choice = 0
      while choice != 4:
-          print("*** Book Manager ***")
+          print("*** Book Menu ***")
           print("1. Add a book")
           print("2. Lookup book")
           print("3. Display all books")
